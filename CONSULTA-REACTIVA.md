@@ -30,3 +30,19 @@ La comunicación no bloqueante permite que los receptores consuman recursos solo
 
 
 ## Patron Observer
+
+El patrón de diseño observer facilita la observación de los cambios en un objeto. En este enfoque, cada modificación que afecta al estado del objeto obsercador activa una notificacion a los observadores, y esta dinámica se conoce como el modelo Publicador-Suscriptor. En particular, el patrón Observer es utilizado en el diseño de interfaces gráficas de usuario(GUI) debido a su capacidad para desvincular los componentes gráficos de las acciones específicas a realizar.
+
+Los elementos clave de este patrón se detallan a continuación:
+
+**1.IObservable (o Sujeto):** Esta interfaz debe ser implementada por todos los objetos que deseen ser observados, definiendo los métodos esenciales a implementar
+
+**2. CencreteObservable (o SujetoConcreto):** Esta clase representa el objeto que dessea ser observado. Implementa la interfaz IObservable y cumple con la implementacion de sus métodos.
+
+**3.IObserver (o Observador):** Interfaz que debe implementar todos los objetos que desean observar los cambios en el objeto observado.
+
+**4. ConcreteObserver (o Observador Concreto):** Clase concreta que está atenta a los cambios en una IObservablr. Hereda de IObserver y debe implementar sus métodos.
+
+En el proceso, ObserverA y ObserverB se registran con el objeto Observable para recibir notificaciones sobre cualquier cambio. Cuando se produce una modificación en el estado del Observer, todos los Observers son notificados de manera simultánea sobre el cambio que ha ocurrido.
+
+
