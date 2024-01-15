@@ -3,19 +3,30 @@
 El manifiesto reactivo o tambien llamado Reactive Manifesto es el documento en el cual se definen los principios fundamentales de la programacion reactiva, 
 el manifiesto reactivo fue creado en el año 2013 por el grupo de desarrolladores liderado por Jonas Boner.
 
-Dentro del manifiesto reactivo existe 4 principios:
+Dentro del manifiesto reactivo existe **4 principios**:
 
-Responsivos: Los sistemas muestran una capacidad para responder de manera oportuna.
+**Responsivos:** Los sistemas muestran una capacidad para responder de manera oportuna.
 
 La responsividad se considera fundamental para la usabilidad y utilidad, y va mas alla al implicar la detención rápida y tratamiento efectivo de problemas. Los sistemas responsivos se centran en offrecer tiempos de respuesta rápidos y consistentes, estableciendo límites superiores para garantizar un buen servicio.
 Este comportamiento coherente facilita el manejo de errores, construye confianza con el usuario y fomenta una mayor interacción.
 
-Resilientes: Los sistemas mantienen su capacidad de respuesta frente a fallas. Esto se aplica no solo a sistemas de misión crítica con alta disponibilidad, sino a cualquier sistema que carezca de resilencia y, por ende, no pueda ser responsivos tras una falla.
+**Resilientes:** Los sistemas mantienen su capacidad de respuesta frente a fallas. Esto se aplica no solo a sistemas de misión crítica con alta disponibilidad, sino a cualquier sistema que carezca de resilencia y, por ende, no pueda ser responsivos tras una falla.
 
 La resilencia se logra mediante la recopilación, contención, aislamiento y delegación. Las fallas se contienen dentro de cada componente, aislado y cada uno de los demás y asegurando que las partes del sistema puedan fallar y recuperarse sin comprometer el sistema en conjunto.
 
 La recuperación de cada componente se delega a otro externo, y la alta disponibilidad se garantiza mediante la replicación cuando sea necesario, evitando que el cliente de cada componente tenga que gestionar sus propias fallas.
 
+**Elasticos:** El sistema mantiene su capacidad de respuesta ante variaciones en la carga del trabajo. Los sistemas reactivos pueden adaptarse a cambios en la frecuencia de las peticiones ajustando los recursos asignados para atenderlas.
+
+Esto implica diseños sin puntos de contención o cuellos de botella centralizados, lo que permite fragmentar o recopilar componentes y distribuir las entradas a través de ellos. Estos sistemas también admiten algoritmos predictivos, así como reactivos y de escalabilidad, proporcionando medidas de rendimiento relevantes en tiempo real.
+
+Logran elasticidad de manera rentable en plataformas de bajo costo, ya sea en hadware o software, alfragmentar o replicar componentes según sea necesario.
+
+**Orientado a Mensajes:** Los sistemas reactivos confían en el intercambio asíncronos para establecer límites entre componentes, garantizando bajo acoplamiento, aislamiento, transparencia de ubicacion y proporcionando medios para delegar errores a través de mensajes.
+
+Utilizar explícitamente el intercambio de mensajes ayuda en la gestión de la carga, la elasticidad y el control del flujo, mediante la conformación y monitoreo de las colas en el sistema, así como la aplicación de contrapresión cuando sea necesario. La ubicación transparente de mensajes como medio de comunicación permite que el administración de fallas trabaje con bloques y semánticas consistentes a través de un clúster o dentro de un solo nodo.
+
+La comunicación no bloqueante permite que los receptores consuman recursos solo cuando están activos, reduciendo la sobrecarga del sistema.
 
 
 
