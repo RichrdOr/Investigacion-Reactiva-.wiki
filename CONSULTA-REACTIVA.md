@@ -29,4 +29,4 @@ Utilizar explícitamente el intercambio de mensajes ayuda en la gestión de la c
 La comunicación no bloqueante permite que los receptores consuman recursos solo cuando están activos, reduciendo la sobrecarga del sistema.
 
 
-
+## Patron Observer
