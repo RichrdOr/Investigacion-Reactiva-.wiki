@@ -29,7 +29,7 @@ Utilizar explícitamente el intercambio de mensajes ayuda en la gestión de la c
 La comunicación no bloqueante permite que los receptores consuman recursos solo cuando están activos, reduciendo la sobrecarga del sistema.
 
 
-## Patron Observer
+## Patrón Observer
 
 El patrón de diseño observer facilita la observación de los cambios en un objeto. En este enfoque, cada modificación que afecta al estado del objeto obsercador activa una notificacion a los observadores, y esta dinámica se conoce como el modelo Publicador-Suscriptor. En particular, el patrón Observer es utilizado en el diseño de interfaces gráficas de usuario(GUI) debido a su capacidad para desvincular los componentes gráficos de las acciones específicas a realizar.
 
@@ -44,5 +44,33 @@ Los elementos clave de este patrón se detallan a continuación:
 **4. ConcreteObserver (o Observador Concreto):** Clase concreta que está atenta a los cambios en una IObservablr. Hereda de IObserver y debe implementar sus métodos.
 
 En el proceso, ObserverA y ObserverB se registran con el objeto Observable para recibir notificaciones sobre cualquier cambio. Cuando se produce una modificación en el estado del Observer, todos los Observers son notificados de manera simultánea sobre el cambio que ha ocurrido.
+
+### Ventajas y Desventajas de la Programación Reactiva
+
+La programación reactiva ha ganado una creciente popularodad entre los desarroladores de software, convirtiéndose en una herramienta y paradigma de programación en auge. Este enfoque permite que los desarrolladores construir aplicaciones que responden de manera inmediata a los cambios en su entorno.
+
+**VENTAJAS DE LA PROGRAMACIÓN REACTIVA**
+
+**1. Mejora la escabilidad:** La programación reactiva optimiza el uso de recursos y puede escalar eficientemente para manejar un alto volumen de solicitudes.
+
+**2. Alta disponibilidad:** Diseñada para garantizar que los sitemas estén disponibles incluso en períodos de alta demanda.
+
+**3. Eficiencia mejorada:** Evita el desperdicio de recursos, mejorando la eficiencia y reduciendo los costos computacionales.
+
+**4. Simplificación de aplicaciones concurrentes:** Facilita la creación de aplicaciones concurrentes, permitiendo que los desarrolladores se centren en la lógica de negocio en lugar de la gestión de hilos.
+
+**5. Mejora el rendimiento:** Diseñada para minimizar el tiempo de respuesta y mejora el rendimiento, permitiendo respuestas rápidas a las solicitudes del usuaario.
+
+**DESVENTAJAS**
+
+**1.Mayor Complejidad:** Puede ser más comlicada en comparación con otros enfoques, lo que requiere una comprensión más profunda y puede hacer que la corrección de erroes sea más desafiante.
+
+**2.Curva de aprendizaje más pronunciada:** La mayor complejidad conlleva una mayor curva de aprendizaje para los desarrolladores, quienes podrián necesitar más tiempo para familiarizarse con los conceptos antes de empezar a codificar.
+
+**3. Falta de Soporte:** Al ser una tecnología relativamente nueva, la programación reactiva aún carece del mismo nivel de soporte que otros paradigmas más establecidos. Esto puede dificultar la búsqueda de amplia documentación y recursos útiles.
+
+La programación reactiva ofrece beneficios como mayor escalabilidad, eficiencia mejorada y rendimiento superior. Sin embargo, también presenta desafíos como mayor complejidad, una curva de aprendizaje más empinada y una disponibilidad limitada de recursos de apoyo.
+
+
 
 
