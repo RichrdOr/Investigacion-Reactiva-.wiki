@@ -3,6 +3,8 @@
 El manifiesto reactivo o tambien llamado Reactive Manifesto es el documento en el cual se definen los principios fundamentales de la programacion reactiva, 
 el manifiesto reactivo fue creado en el año 2013 por el grupo de desarrolladores liderado por Jonas Boner.
 
+Se trata de un enfoque que se centra en la manipulación de flujos de datos, ya sean finitos o infinitos, de manera asíncrona. En este paradigma, las aplicaciones responden a los cambios mediante la ejecución de eventos. Su principal objetivo es gestionar eficientemente flujos de datos asíncronos, utilizando el patrón de diseño Observer. En los sistemas reactivos, los datos que fluyen continuamente desencadenan eventos, notificando y actualizando objetos según cambios de estado, evitando la necesidad de consultar activamente los cambios. Este enfoque permite que los eventos se realicen de forma asíncrona para que los observadores puedan procesarlos.
+
 Dentro del manifiesto reactivo existe **4 principios**:
 
 **Responsivos:** Los sistemas muestran una capacidad para responder de manera oportuna.
@@ -71,6 +73,30 @@ La programación reactiva ha ganado una creciente popularodad entre los desarrol
 
 La programación reactiva ofrece beneficios como mayor escalabilidad, eficiencia mejorada y rendimiento superior. Sin embargo, también presenta desafíos como mayor complejidad, una curva de aprendizaje más empinada y una disponibilidad limitada de recursos de apoyo.
 
+#### FRAMEWORKS REACTIVOS
 
+Existen varios frameworks reaactivos que se utilizan en diversos lenguajes de programación mediantes los cuales se puede dar la programacion reactiva:
 
+* RxJava/RxKotlin/RxSwift/Rx.NET (Reactive Extensions): Estos frameworks están diseñados para la programación reactiva en Java, Kotlin, Swift y .NET, respectivamente. Ofrecen una interfaz común para la programación reactiva en varios lenguajes.
 
+* ReactiveX (RxJS): La versión de Reactive Extensions para JavaScript, se emplea en la programación reactiva en el lado del cliente, especialmente en aplicaciones web.
+
+* Spring Reactor: Un framework reactivo para Java, utilizado para construir aplicaciones reactivas en la plataforma Spring.
+
+* Akka: Un toolkit y framework de actores para desarrollar sistemas concurrentes y distribuidos. Aunque está escrito en Scala, se puede utilizar también con Java.
+
+* Vert.x: Un toolkit para desarrollar aplicaciones reactivas en la JVM. Es compatible con varios lenguajes, como Java, Kotlin, Groovy y JavaScript.
+
+* Erlang/OTP: Erlang es un lenguaje de programación, y OTP (Open Telecom Platform) es su framework, diseñado para construir sistemas concurrentes y distribuidos altamente escalables.
+
+* Meteor: Un framework completo para construir aplicaciones web reactivas utilizando JavaScript.
+
+* Angular (con el uso de RxJS): Angular, un framework de desarrollo de aplicaciones web desarrollado por Google, utiliza RxJS para la programación reactiva.
+
+* Reactor (Proyecto Reactor): Un proyecto de la Fundación Spring que ofrece un conjunto de API para la programación reactiva en Java.
+
+* Play Framework: Un framework web y de aplicaciones en tiempo real para Java y Scala que utiliza el modelo de concurrencia basado en Akka.
+
+Los frameworks reactivos son esenciales en el desarrollo de software moderno, facilitando la creación de aplicaciones eficientes y escalables. Estos frameworks permiten gestionar la complejidad y mejorar la exeriencia del usuario al proporcionar un enfoque reactivo. La programación reactiva junto a estos frameworks son son importantes en el mundo de la programación para la creación de sistemas y aplicaciones.
+
+##### 
