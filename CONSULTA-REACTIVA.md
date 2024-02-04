@@ -99,4 +99,18 @@ Existen varios frameworks reaactivos que se utilizan en diversos lenguajes de pr
 
 Los frameworks reactivos son esenciales en el desarrollo de software moderno, facilitando la creación de aplicaciones eficientes y escalables. Estos frameworks permiten gestionar la complejidad y mejorar la exeriencia del usuario al proporcionar un enfoque reactivo. La programación reactiva junto a estos frameworks son son importantes en el mundo de la programación para la creación de sistemas y aplicaciones.
 
-#####
+##### OPERADORES EN LA PROGRAMACION REACTIVA #####
+
+Dentro de la programación reactiva,los operadores son funciones especializadas que permiten manipular y transformar secuencias de eventos asíncronos, conocidos como observables. Estas operaciones incluyen filtrado, transformación y combinación de datos, que dan un enfoque declarativo y potente para manejar flujos de información en tiempo real.
+
+Los operadores son clave para la construir aplicaciones más eficientes y mantenibles al facilitar la composicion y manipulación intuitiva de datos reactivos.
+
+Los operadores mas reconocidos son:
+
+Operadores de Creación: Incluyen funciones como "create()", que transforman una función "onSubcription" en un Observable, "of()", que convierte una lista de argumentos en una secuencia observable, y "from()", que crea un Observable a partir de una matriz u objeto interable.
+
+Operadores de transformación: Destaca "map()", que transforma cada elemento de la secuencia Observable, similar a la función "map" de Array.
+
+Operadores de filtrado: Se presenta filter() que permite seleccionar elementos de una colección que cumplan una condición específica..
+
+Operadores de combinación: El operador merge() es relevante ya que se suscribe a todas las entradas y reenvía todos los valores de los observables de entrada y salida, sin realizar transformaciones. La salida observable se complementa cuando los observables de entrada se han completado.
